@@ -1,6 +1,8 @@
 # ✒️ Desafío: "Amigo secreto" - Alura Latam
 El objetivo de este proyecto es realizar un sorteo de nombres. Alura Latam me proporciono la maquetación de HTML5,CSS3
 
+![pagina](https://github.com/litahu/secret-friend-random/blob/main/secret_friend.gif)
+
 ## Aprendizaje 👨‍💻
 Mi aporte fue introducir la lógica de programación en Java dentro del proyecto
 
